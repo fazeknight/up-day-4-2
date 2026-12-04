@@ -1,0 +1,189 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-Light.ttf');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-Medium.ttf');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-SemiBold.ttf');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --color-gray-dark:  #343A40;  
+    --color-gray-light: #CED4DA;  
+    --color-green:      #28A745;  
+    --color-green-dark: #218838;  
+    --color-white:      #FFFFFF;  
+}
+
+body {
+    font-family: 'Roboto', system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-gray-dark);
+    background-color: var(--color-gray-light);
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;   
+    color: var(--color-gray-dark);
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;  
+    color: var(--color-gray-dark);
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 600;  
+    color: var(--color-gray-dark);
+}
+
+small, .text-muted, .form-text {
+    font-size: 12px;
+    font-weight: 300;   
+}
+
+
+.bg-primary {
+    background-color: var(--color-green) !important;
+}
+
+.text-primary {
+    color: var(--color-green) !important;
+}
+
+.btn-primary {
+    background-color: var(--color-green);
+    border-color: var(--color-green);
+    font-weight: 500;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--color-green-dark) !important;
+    border-color: var(--color-green-dark) !important;
+}
+
+.btn-success {
+    background-color: var(--color-green);
+    border-color: var(--color-green);
+}
+
+.btn-success:hover {
+    background-color: var(--color-green-dark);
+    border-color: var(--color-green-dark);
+}
+
+.btn-outline-light {
+    color: var(--color-white);
+    border-color: var(--color-white);
+}
+
+.btn-outline-light:hover {
+    background-color: var(--color-white);
+    color: var(--color-gray-dark);
+}
+
+.navbar {
+    background-color: var(--color-green) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--color-white) !important;
+}
+
+.card {
+    border: 1px solid var(--color-gray-light);
+    border-radius: 8px;
+    background-color: var(--color-white);
+}
+
+.card-header {
+    font-weight: 600;
+    color: var(--color-gray-dark);
+    background-color: var(--color-white) !important;
+    border-bottom: 1px solid var(--color-gray-light);
+}
+
+.form-control,
+.form-select {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    border-color: var(--color-gray-light);
+    color: var(--color-gray-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-green);
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--color-gray-dark);
+}
+
+.table {
+    color: var(--color-gray-dark);
+}
+
+.table thead th {
+    font-weight: 600;
+    color: var(--color-gray-dark);
+    border-bottom: 2px solid var(--color-gray-light);
+}
+
+.badge.bg-secondary { 
+    background-color: var(--color-gray-dark) !important; 
+}
+.badge.bg-info { 
+    background-color: var(--color-green) !important; color: var(--color-white); 
+}
+.badge.bg-success {
+     background-color: #198754 !important; 
+    }
+
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.1);
+    border-color: var(--color-green);
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    border-color: #dc3545;
+    color: #721c24;
+}
